@@ -1,0 +1,111 @@
+body {
+    background: #ffffff !important;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 400px;
+}
+
+.card {
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    border: 2px solid #8AF135;
+    background-color: #0F2923;
+}
+
+.card-header {
+    background: transparent;
+    border-bottom: none;
+    padding-top: 2rem;
+}
+
+.card-header .logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    margin-bottom: 8px;
+}
+
+.card-header .logo-container img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.card-header h2 {
+    color: #ffffff;
+    font-weight: 700;
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+.card-header .text-muted {
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.card-body {
+    padding: 0 2rem 2rem 2rem;
+}
+
+.input-group-text {
+    background-color: #1a3d35;
+    border: 1px solid rgba(138, 241, 53, 0.3);
+    color: #8AF135;
+    border-radius: 10px 0 0 10px;
+}
+
+.form-control {
+    background-color: #1a3d35;
+    border: 1px solid rgba(138, 241, 53, 0.3);
+    color: #ffffff;
+    border-radius: 0 10px 10px 0;
+    padding: 12px 16px;
+}
+
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.form-control:focus {
+    background-color: #1a3d35;
+    border-color: #8AF135;
+    box-shadow: 0 0 0 0.2rem rgba(138, 241, 53, 0.25);
+    color: #ffffff;
+}
+
+.btn-login {
+    background-color: #8AF135 !important;
+    color: #0F2923 !important;
+    border: none !important;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-login:hover {
+    background-color: #7adf2e !important;
+    color: #0F2923 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(138, 241, 53, 0.4);
+}
+
+.alert-danger {
+    background-color: rgba(220, 53, 69, 0.2);
+    border: 1px solid #dc3545;
+    color: #ff6b6b;
+}
+
+.alert-danger .btn-close {
+    filter: brightness(0) invert(1);
+}
+
+.text-muted {
+    color: rgba(255, 255, 255, 0.6) !important;
+}

@@ -1,0 +1,139 @@
+.highlight-bg {
+    background-color: #8AF135 !important;
+    color: #0F2923 !important;
+}
+
+.highlight-text {
+    color: #8AF135 !important;
+}
+
+.highlight-border {
+    border-color: #8AF135 !important;
+}
+
+.highlight-hover:hover {
+    background-color: #8AF135 !important;
+    color: #0F2923 !important;
+    transition: all 0.3s ease;
+}
+
+.highlight-btn {
+    background-color: #8AF135 !important;
+    color: #0F2923 !important;
+    border: none !important;
+}
+
+.highlight-btn:hover {
+    background-color: #7adf2e !important;
+    color: #0F2923 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(138, 241, 53, 0.4);
+}
+
+.small-box .icon i {
+    color: rgba(138, 241, 53, 0.3);
+}
+
+.card-highlight {
+    border-top: 4px solid #8AF135 !important;
+}
+
+.info-box .info-box-icon {
+    background-color: #8AF135 !important;
+    color: #0F2923 !important;
+}
+
+.info-box .info-box-icon i {
+    color: #0F2923 !important;
+}
+
+.badge-highlight {
+    background-color: #8AF135 !important;
+    color: #0F2923 !important;
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(138, 241, 53, 0.1) !important;
+}
+
+.small-box-primary {
+    background-color: #0F2923 !important;
+    color: #ffffff !important;
+}
+
+.small-box-secondary {
+    background-color: #1a3d35 !important;
+    color: #ffffff !important;
+}
+
+.small-box-tertiary {
+    background-color: #2a5a4f !important;
+    color: #ffffff !important;
+}
+
+.small-box-quaternary {
+    background-color: #3a7a6d !important;
+    color: #ffffff !important;
+}
+
+.card-header-dark {
+    background-color: #0F2923 !important;
+    color: #ffffff !important;
+}
+
+.card-header-dark .card-title {
+    color: #ffffff !important;
+}
+
+.card-header-dark .card-title i {
+    color: #8AF135 !important;
+}
+
+.welcome-card {
+    border: 2px solid #8AF135 !important;
+}
+
+.welcome-card .card-header {
+    background-color: #0F2923 !important;
+    color: #ffffff !important;
+    border-bottom: 2px solid #8AF135 !important;
+}
+
+.welcome-card .card-header .card-title {
+    color: #ffffff !important;
+}
+
+.welcome-card .card-header .card-title i {
+    color: #8AF135 !important;
+}
+
+.welcome-card .btn-secondary-custom {
+    background-color: #0F2923 !important;
+    color: #ffffff !important;
+    border: 2px solid #8AF135 !important;
+}
+
+.welcome-card .btn-secondary-custom:hover {
+    background-color: #1a3d35 !important;
+    color: #ffffff !important;
+}
+
+.info-box-icon-custom {
+    background-color: #8AF135 !important;
+    color: #0F2923 !important;
+}
+
+.badge-active {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background-color: #8AF135 !important;
+    color: #0F2923 !important;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+.icon-highlight {
+    color: #8AF135 !important;
+}
